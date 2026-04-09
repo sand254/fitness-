@@ -1,0 +1,7 @@
+{
+  "name": "Fitness Pro",
+  "description": "Premium fitness coaching in Mombasa, Kenya. Transform your body with high-intensity training, personal coaching, and elite fitness programs.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
